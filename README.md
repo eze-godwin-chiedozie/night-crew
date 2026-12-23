@@ -107,3 +107,9 @@ Score: 91%
 - Operate: ready. Workflow/run trace receipt exists
 - Learn: ready. Learning signals remain supervised or explicitly disabled
 - Ship: needs_review. Development release record exists and production promotion remains gated
+
+
+## Demo and analysis
+
+- Demo video: https://youtu.be/18KKJfZBeYQ
+- SonarQube Cloud: https://sonarcloud.io/project/overview?id=eze-godwin-chiedozie_night-crew
